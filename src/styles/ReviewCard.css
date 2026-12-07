@@ -1,0 +1,54 @@
+.review-card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 12px;
+    background-color: var(--highlight-color-1);
+    padding: 12px 16px;
+    width: 360px;
+    height: 200px;
+    border-radius: 16px;
+}
+
+.profile {
+    display: flex;
+    align-content: center;
+    gap: 12px;
+}
+
+.profile h3 {
+    align-self: center;
+    font-family: var(--second-font), serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--primary-color-1);
+}
+
+.profile img {
+    object-fit: cover;
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    .review-card {
+        flex-wrap: wrap;
+        width: 360px;
+        height: 200px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .review-card {
+
+    }
+
+    .profile {
+
+    }
+
+
+}

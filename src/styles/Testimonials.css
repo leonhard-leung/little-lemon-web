@@ -1,0 +1,47 @@
+#testimonials {
+    padding-block: 5rem;
+    background-color: var(--secondary-color-1);
+}
+
+#testimonials h2 {
+    grid-column: 1 / 5;
+    justify-self: center;
+}
+
+.review-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 24px;
+    grid-column: 1 / 5;
+    align-items: center;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    .review-container {
+        flex-direction: row;
+        grid-column: 1 / 9;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 3rem;
+    }
+
+    #testimonials h2 {
+        grid-column: 1 / 9;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .review-container {
+        margin-top: 4rem;
+        grid-column: 1 / 13;
+    }
+
+    #testimonials h2 {
+        grid-column: 1 / 13;
+    }
+}

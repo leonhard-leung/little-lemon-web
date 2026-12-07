@@ -10,6 +10,9 @@
 
   --text-color-light: #FFFFFF;
   --text-color-dark: #333333;
+
+  --first-font: 'Markazi Text';
+  --second-font: 'Karla';
 }
 
 *,
@@ -21,14 +24,14 @@
 }
 
 body {
-  font-family: 'Karla', sans-serif;
+  font-family: var(--second-font), serif;
   color: var(--text-color-dark);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Markazi Text', serif;
+  font-family: var(--first-font), serif;
   font-weight: 800;
 }
 

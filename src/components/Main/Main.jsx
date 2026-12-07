@@ -1,14 +1,13 @@
 import Hero from "./Hero";
+import Specials from "./Specials";
+import Testimonials from "./Testimonials";
 
 const Main = () => {
     return (
         <main>
             <Hero />
-
-            <section id="specials"></section>
-
-            <section id="testimonials"></section>
-
+            <Specials />
+            <Testimonials />
             <section id="about"></section>
         </main>
     );
