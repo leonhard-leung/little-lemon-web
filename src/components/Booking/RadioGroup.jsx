@@ -1,4 +1,4 @@
-import "../styles/RadioGroup.css";
+import "../../styles/RadioGroup.css";
 
 const RadioGroup = ({ label, name, options, value, onChange }) => {
     return (

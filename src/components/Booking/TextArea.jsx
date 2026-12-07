@@ -1,4 +1,4 @@
-import "../styles/TextArea.css";
+import "../../styles/TextArea.css";
 
 const TextArea = ({ label, name, value, onChange, placeholder, rows = 4 }) => {
     return (

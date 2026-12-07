@@ -1,10 +1,10 @@
 import "../styles/Button.css";
 
-const Button = ({ children, className, onClick }) => {
+const Button = ({ children, className, onClick, type ="button" }) => {
     return (
       <button
           className={className}
-          type="button"
+          type={type}
           onClick={onClick}
       >
           {children}

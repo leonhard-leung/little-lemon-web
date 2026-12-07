@@ -37,6 +37,15 @@
     margin-bottom: 50px;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-button {
+    align-self: center;
+}
 
 /* Tablet */
 @media (min-width: 600px) {

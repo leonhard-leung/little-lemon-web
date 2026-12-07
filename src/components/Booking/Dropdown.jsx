@@ -1,4 +1,4 @@
-import "../styles/Dropdown.css";
+import "../../styles/Dropdown.css";
 
 const Dropdown = ({ label, name, options, value, onChange }) => {
     return (

@@ -1,4 +1,4 @@
-import "../styles/TextField.css";
+import "../../styles/TextField.css";
 
 const TextField = ({ label, type = "text", name, value, onChange, placeholder}) => {
     return (
