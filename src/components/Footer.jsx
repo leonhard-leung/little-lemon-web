@@ -30,10 +30,18 @@ const Footer = () => {
             <div className="social-media-container">
                 <h3>Social Media</h3>
                 <ul>
-                    <li><a>Facebook</a></li>
-                    <li><a>Instagram</a></li>
-                    <li><a>X</a></li>
-                    <li><a>TikTok</a></li>
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </li>
+                    <li>
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+                    </li>
+                    <li>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    </li>
                 </ul>
             </div>
         </footer>

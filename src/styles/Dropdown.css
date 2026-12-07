@@ -1,0 +1,20 @@
+.dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dropdown label {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.dropdown select {
+    height: 50px;
+    padding: 0 24px;
+    border: 2px solid var(--primary-color-1);
+    border-radius: 16px;
+    font-size: 16px;
+    background-color: var(--highlight-color-1);
+    cursor: pointer;
+}
