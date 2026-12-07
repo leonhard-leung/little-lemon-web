@@ -1,6 +1,7 @@
 import Hero from "./Hero";
 import Specials from "./Specials";
 import Testimonials from "./Testimonials";
+import About from "./About";
 
 const Main = () => {
     return (
@@ -8,7 +9,7 @@ const Main = () => {
             <Hero />
             <Specials />
             <Testimonials />
-            <section id="about"></section>
+            <About />
         </main>
     );
 }

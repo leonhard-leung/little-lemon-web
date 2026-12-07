@@ -11,7 +11,7 @@ const ProductCard = ({ image, alt, name, price, desc }) => {
                     <span>{price}</span>
                 </div>
                 <p>{desc}</p>
-                <a>
+                <a href="#order">
                     Order a delivery <img src={DeliveryIcon} alt="Delivery Icon" />
                 </a>
             </div>
