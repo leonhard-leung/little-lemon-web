@@ -1,8 +1,7 @@
 import "../../styles/BookingPage.css";
 import BookingForm from "./BookingForm";
 
-
-const BookingPage = ({ availableTimes, dispatch}) => {
+const BookingPage = ({ availableTimes, dispatch }) => {
     return (
         <main className="booking-page-container grid">
             <div className="booking-page-heading">
@@ -16,6 +15,6 @@ const BookingPage = ({ availableTimes, dispatch}) => {
             />
         </main>
     );
-}
+};
 
 export default BookingPage;

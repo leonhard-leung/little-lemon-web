@@ -22,6 +22,8 @@ const BookingForm = ({ availableTimes, dispatch }) => {
 
         setDate(selectedDate);
 
+        setTime("");
+
         const [year, month, day] = selectedDate.split("-");
 
         const dateObject = new Date(
@@ -38,7 +40,27 @@ const BookingForm = ({ availableTimes, dispatch }) => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-    }
+
+        const formData = {
+            firstName,
+            lastName,
+            email,
+            date,
+            time,
+            numDiners,
+            occasion,
+            seatingPreference,
+            specialRequest,
+        };
+
+        const isSubmitted = window.submitAPI(formData);
+
+        if (isSubmitted) {
+            alert("Your reservation has been submitted!");
+        } else {
+            alert("Sorry, we couldn't submit your reservation. Please try again.");
+        }
+    };
 
     return (
         <form onSubmit={handleSubmit}>
