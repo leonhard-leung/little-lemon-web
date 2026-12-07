@@ -1,0 +1,101 @@
+header {
+    position: relative;
+    height: 110px;
+    align-items: center;
+}
+
+header > img {
+    justify-self: center;
+    width: 200px;
+    max-width: 100%;
+    grid-column: 2 / 4;
+}
+
+.mobile-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    background-color: #EDEFEE;
+
+    transition: max-height 0.3s ease-out;
+}
+
+.mobile-nav--open {
+    max-height: 200px;
+}
+
+
+.hamburger-menu {
+    display: flex;
+    width: 32px;
+    justify-self: end;
+    grid-column: 4 / 5;
+}
+
+.hamburger-menu > img {
+    width: 28px;
+}
+
+.desktop-nav {
+    display: none;
+}
+
+/*
+================================
+MEDIA QUERY
+================================
+*/
+
+/* Tablet */
+@media (min-width: 600px) {
+    header > img {
+        grid-column: 3 / 7;
+    }
+
+    .hamburger-menu {
+        grid-column: 8 / 9;
+    }
+
+    .mobile-nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    header > img {
+        justify-self: start;
+        grid-column: 3 / 5;
+    }
+
+    .desktop-nav {
+        display: block;
+        grid-column: 5 / 11;
+    }
+
+    .desktop-nav ul {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .desktop-nav li {
+        /*color: #333333;*/
+    }
+
+    .hamburger-menu {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: none;
+    }
+}
